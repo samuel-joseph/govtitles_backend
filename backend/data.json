@@ -1,0 +1,741 @@
+{
+  "titles": [
+    {
+      "number": 1,
+      "name": "General Provisions",
+      "latest_amended_on": "2022-12-29",
+      "latest_issue_date": "2024-05-17",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2022-12-29 to 2024-05-17": 0,
+        "2024-05-17 to 2025-09-22": 0
+      },
+      "wordCount": 68018,
+      "avgSentenceLength": 18,
+      "paragraphCount": 3274,
+      "sentenceCount": 3860
+    },
+    {
+      "number": 2,
+      "name": "Federal Financial Assistance",
+      "latest_amended_on": "2025-01-03",
+      "latest_issue_date": "2025-05-15",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-01-03 to 2025-05-15": 0,
+        "2025-05-15 to 2025-09-22": 0
+      },
+      "wordCount": 337087,
+      "avgSentenceLength": 16,
+      "paragraphCount": 19897,
+      "sentenceCount": 22306
+    },
+    {
+      "number": 3,
+      "name": "The President",
+      "latest_amended_on": "2015-03-17",
+      "latest_issue_date": "2024-05-17",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2015-03-17 to 2024-05-17": 0,
+        "2024-05-17 to 2025-09-22": 0
+      },
+      "wordCount": 4223,
+      "avgSentenceLength": 17,
+      "paragraphCount": 244,
+      "sentenceCount": 234
+    },
+    {
+      "number": 4,
+      "name": "Accounts",
+      "latest_amended_on": "2024-07-18",
+      "latest_issue_date": "2024-07-18",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2024-07-18 to 2025-09-22": 0
+      },
+      "wordCount": 60501,
+      "avgSentenceLength": 20,
+      "paragraphCount": 2691,
+      "sentenceCount": 3082
+    },
+    {
+      "number": 5,
+      "name": "Administrative Personnel",
+      "latest_amended_on": "2025-09-15",
+      "latest_issue_date": "2025-09-15",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-15 to 2025-09-22": 0
+      },
+      "wordCount": 1630262,
+      "avgSentenceLength": 18,
+      "paragraphCount": 90699,
+      "sentenceCount": 90955
+    },
+    {
+      "number": 6,
+      "name": "Domestic Security",
+      "latest_amended_on": "2025-06-09",
+      "latest_issue_date": "2025-06-09",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-06-09 to 2025-09-22": 0
+      },
+      "wordCount": 255475,
+      "avgSentenceLength": 21,
+      "paragraphCount": 9002,
+      "sentenceCount": 12532
+    },
+    {
+      "number": 7,
+      "name": "Agriculture",
+      "latest_amended_on": "2025-09-22",
+      "latest_issue_date": "2025-09-22",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {},
+      "wordCount": 5633040,
+      "avgSentenceLength": 18,
+      "paragraphCount": 363760,
+      "sentenceCount": 321564
+    },
+    {
+      "number": 8,
+      "name": "Aliens and Nationality",
+      "latest_amended_on": "2025-09-05",
+      "latest_issue_date": "2025-09-05",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-05 to 2025-09-22": 0
+      },
+      "wordCount": 816635,
+      "avgSentenceLength": 24,
+      "paragraphCount": 24241,
+      "sentenceCount": 34139
+    },
+    {
+      "number": 9,
+      "name": "Animals and Animal Products",
+      "latest_amended_on": "2025-07-01",
+      "latest_issue_date": "2025-07-01",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-07-01 to 2025-09-22": 0
+      },
+      "wordCount": 1054353,
+      "avgSentenceLength": 20,
+      "paragraphCount": 50773,
+      "sentenceCount": 53784
+    },
+    {
+      "number": 10,
+      "name": "Energy",
+      "latest_amended_on": "2025-09-22",
+      "latest_issue_date": "2025-09-22",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {},
+      "wordCount": 2599359,
+      "avgSentenceLength": 18,
+      "paragraphCount": 173198,
+      "sentenceCount": 157659
+    },
+    {
+      "number": 11,
+      "name": "Federal Elections",
+      "latest_amended_on": "2025-02-20",
+      "latest_issue_date": "2025-04-25",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-02-20 to 2025-04-25": 0,
+        "2025-04-25 to 2025-09-22": 0
+      },
+      "wordCount": 241781,
+      "avgSentenceLength": 19,
+      "paragraphCount": 8623,
+      "sentenceCount": 12682
+    },
+    {
+      "number": 12,
+      "name": "Banks and Banking",
+      "latest_amended_on": "2025-07-21",
+      "latest_issue_date": "2025-07-21",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-07-21 to 2025-09-22": 0
+      },
+      "wordCount": 5663152,
+      "avgSentenceLength": 20,
+      "paragraphCount": 214748,
+      "sentenceCount": 291035
+    },
+    {
+      "number": 13,
+      "name": "Business Credit and Assistance",
+      "latest_amended_on": "2025-07-03",
+      "latest_issue_date": "2025-07-03",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-07-03 to 2025-09-22": 0
+      },
+      "wordCount": 556723,
+      "avgSentenceLength": 21,
+      "paragraphCount": 29171,
+      "sentenceCount": 27842
+    },
+    {
+      "number": 14,
+      "name": "Aeronautics and Space",
+      "latest_amended_on": "2025-09-15",
+      "latest_issue_date": "2025-09-15",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-15 to 2025-09-22": 0
+      },
+      "wordCount": 2187239,
+      "avgSentenceLength": 18,
+      "paragraphCount": 155142,
+      "sentenceCount": 130884
+    },
+    {
+      "number": 15,
+      "name": "Commerce and Foreign Trade",
+      "latest_amended_on": "2025-09-17",
+      "latest_issue_date": "2025-09-18",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-17 to 2025-09-18": 0,
+        "2025-09-18 to 2025-09-22": 0
+      },
+      "wordCount": 1582578,
+      "avgSentenceLength": 13,
+      "paragraphCount": 163689,
+      "sentenceCount": 139706
+    },
+    {
+      "number": 16,
+      "name": "Commercial Practices",
+      "latest_amended_on": "2025-09-05",
+      "latest_issue_date": "2025-09-05",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-05 to 2025-09-22": 0
+      },
+      "wordCount": 958226,
+      "avgSentenceLength": 18,
+      "paragraphCount": 43781,
+      "sentenceCount": 55071
+    },
+    {
+      "number": 17,
+      "name": "Commodity and Securities Exchanges",
+      "latest_amended_on": "2025-09-19",
+      "latest_issue_date": "2025-09-19",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-19 to 2025-09-22": 0
+      },
+      "wordCount": 2444467,
+      "avgSentenceLength": 24,
+      "paragraphCount": 104100,
+      "sentenceCount": 103398
+    },
+    {
+      "number": 18,
+      "name": "Conservation of Power and Water Resources",
+      "latest_amended_on": "2025-08-18",
+      "latest_issue_date": "2025-08-18",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-08-18 to 2025-09-22": 0
+      },
+      "wordCount": 943570,
+      "avgSentenceLength": 17,
+      "paragraphCount": 66754,
+      "sentenceCount": 59386
+    },
+    {
+      "number": 19,
+      "name": "Customs Duties",
+      "latest_amended_on": "2025-09-16",
+      "latest_issue_date": "2025-09-16",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-16 to 2025-09-22": 0
+      },
+      "wordCount": 1478848,
+      "avgSentenceLength": 17,
+      "paragraphCount": 76691,
+      "sentenceCount": 89623
+    },
+    {
+      "number": 20,
+      "name": "Employees' Benefits",
+      "latest_amended_on": "2025-09-18",
+      "latest_issue_date": "2025-09-18",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-18 to 2025-09-22": 0
+      },
+      "wordCount": 2023140,
+      "avgSentenceLength": 19,
+      "paragraphCount": 103309,
+      "sentenceCount": 109509
+    },
+    {
+      "number": 21,
+      "name": "Food and Drugs",
+      "latest_amended_on": "2025-09-22",
+      "latest_issue_date": "2025-09-22",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {},
+      "wordCount": 2830884,
+      "avgSentenceLength": 16,
+      "paragraphCount": 178859,
+      "sentenceCount": 186939
+    },
+    {
+      "number": 22,
+      "name": "Foreign Relations",
+      "latest_amended_on": "2025-09-18",
+      "latest_issue_date": "2025-09-18",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-18 to 2025-09-22": 0
+      },
+      "wordCount": 952055,
+      "avgSentenceLength": 19,
+      "paragraphCount": 44416,
+      "sentenceCount": 49838
+    },
+    {
+      "number": 23,
+      "name": "Highways",
+      "latest_amended_on": "2025-09-22",
+      "latest_issue_date": "2025-09-22",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {},
+      "wordCount": 447955,
+      "avgSentenceLength": 18,
+      "paragraphCount": 29163,
+      "sentenceCount": 26136
+    },
+    {
+      "number": 24,
+      "name": "Housing and Urban Development",
+      "latest_amended_on": "2025-09-15",
+      "latest_issue_date": "2025-09-15",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-15 to 2025-09-22": 0
+      },
+      "wordCount": 1815405,
+      "avgSentenceLength": 20,
+      "paragraphCount": 74085,
+      "sentenceCount": 91669
+    },
+    {
+      "number": 25,
+      "name": "Indians",
+      "latest_amended_on": "2025-06-05",
+      "latest_issue_date": "2025-06-25",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-06-05 to 2025-06-25": 0,
+        "2025-06-25 to 2025-09-22": 0
+      },
+      "wordCount": 837097,
+      "avgSentenceLength": 19,
+      "paragraphCount": 48405,
+      "sentenceCount": 44623
+    },
+    {
+      "number": 26,
+      "name": "Internal Revenue",
+      "latest_amended_on": "2025-09-16",
+      "latest_issue_date": "2025-09-16",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-16 to 2025-09-22": 0
+      },
+      "wordCount": 11980501,
+      "avgSentenceLength": 19,
+      "paragraphCount": 572102,
+      "sentenceCount": 674277
+    },
+    {
+      "number": 27,
+      "name": "Alcohol, Tobacco Products and Firearms",
+      "latest_amended_on": "2025-09-22",
+      "latest_issue_date": "2025-09-22",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {},
+      "wordCount": 1029405,
+      "avgSentenceLength": 13,
+      "paragraphCount": 59160,
+      "sentenceCount": 83405
+    },
+    {
+      "number": 28,
+      "name": "Judicial Administration",
+      "latest_amended_on": "2025-07-03",
+      "latest_issue_date": "2025-07-17",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-07-03 to 2025-07-17": 0,
+        "2025-07-17 to 2025-09-22": 0
+      },
+      "wordCount": 1403092,
+      "avgSentenceLength": 16,
+      "paragraphCount": 72189,
+      "sentenceCount": 93087
+    },
+    {
+      "number": 29,
+      "name": "Labor",
+      "latest_amended_on": "2025-09-15",
+      "latest_issue_date": "2025-09-16",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-15 to 2025-09-16": 0,
+        "2025-09-16 to 2025-09-22": 0
+      },
+      "wordCount": 3916637,
+      "avgSentenceLength": 19,
+      "paragraphCount": 210881,
+      "sentenceCount": 218773
+    },
+    {
+      "number": 30,
+      "name": "Mineral Resources",
+      "latest_amended_on": "2025-09-15",
+      "latest_issue_date": "2025-09-15",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-15 to 2025-09-22": 0
+      },
+      "wordCount": 1371756,
+      "avgSentenceLength": 17,
+      "paragraphCount": 90619,
+      "sentenceCount": 85344
+    },
+    {
+      "number": 31,
+      "name": "Money and Finance: Treasury",
+      "latest_amended_on": "2025-08-26",
+      "latest_issue_date": "2025-08-26",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-08-26 to 2025-09-22": 0
+      },
+      "wordCount": 1365939,
+      "avgSentenceLength": 17,
+      "paragraphCount": 74715,
+      "sentenceCount": 83572
+    },
+    {
+      "number": 32,
+      "name": "National Defense",
+      "latest_amended_on": "2025-08-27",
+      "latest_issue_date": "2025-09-16",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-08-27 to 2025-09-16": 0,
+        "2025-09-16 to 2025-09-22": 0
+      },
+      "wordCount": 1788366,
+      "avgSentenceLength": 17,
+      "paragraphCount": 78982,
+      "sentenceCount": 110110
+    },
+    {
+      "number": 33,
+      "name": "Navigation and Navigable Waters",
+      "latest_amended_on": "2025-09-19",
+      "latest_issue_date": "2025-09-19",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-19 to 2025-09-22": 0
+      },
+      "wordCount": 1512829,
+      "avgSentenceLength": 15,
+      "paragraphCount": 120795,
+      "sentenceCount": 109737
+    },
+    {
+      "number": 34,
+      "name": "Education",
+      "latest_amended_on": "2025-08-15",
+      "latest_issue_date": "2025-08-19",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-08-15 to 2025-08-19": 0,
+        "2025-08-19 to 2025-09-22": 0
+      },
+      "wordCount": 1254034,
+      "avgSentenceLength": 20,
+      "paragraphCount": 79424,
+      "sentenceCount": 65059
+    },
+    {
+      "number": 35,
+      "name": "Reserved",
+      "latest_amended_on": null,
+      "latest_issue_date": null,
+      "up_to_date_as_of": null,
+      "reserved": true,
+      "historicalChanges": {}
+    },
+    {
+      "number": 36,
+      "name": "Parks, Forests, and Public Property",
+      "latest_amended_on": "2025-07-18",
+      "latest_issue_date": "2025-09-17",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-07-18 to 2025-09-17": 0,
+        "2025-09-17 to 2025-09-22": 0
+      },
+      "wordCount": 1086664,
+      "avgSentenceLength": 17,
+      "paragraphCount": 62822,
+      "sentenceCount": 69066
+    },
+    {
+      "number": 37,
+      "name": "Patents, Trademarks, and Copyrights",
+      "latest_amended_on": "2025-08-14",
+      "latest_issue_date": "2025-08-14",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-08-14 to 2025-09-22": 0
+      },
+      "wordCount": 647783,
+      "avgSentenceLength": 18,
+      "paragraphCount": 34837,
+      "sentenceCount": 38213
+    },
+    {
+      "number": 38,
+      "name": "Pensions, Bonuses, and Veterans' Relief",
+      "latest_amended_on": "2025-09-22",
+      "latest_issue_date": "2025-09-22",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {},
+      "wordCount": 1290958,
+      "avgSentenceLength": 17,
+      "paragraphCount": 80879,
+      "sentenceCount": 83507
+    },
+    {
+      "number": 39,
+      "name": "Postal Service",
+      "latest_amended_on": "2025-07-17",
+      "latest_issue_date": "2025-07-17",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-07-17 to 2025-09-22": 0
+      },
+      "wordCount": 320833,
+      "avgSentenceLength": 19,
+      "paragraphCount": 17399,
+      "sentenceCount": 17158
+    },
+    {
+      "number": 40,
+      "name": "Protection of Environment",
+      "latest_amended_on": "2025-09-22",
+      "latest_issue_date": "2025-09-22",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {},
+      "wordCount": 16821008,
+      "avgSentenceLength": 17,
+      "paragraphCount": 1979982,
+      "sentenceCount": 1160945
+    },
+    {
+      "number": 41,
+      "name": "Public Contracts and Property Management",
+      "latest_amended_on": "2025-01-21",
+      "latest_issue_date": "2025-08-12",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-01-21 to 2025-08-12": 0,
+        "2025-08-12 to 2025-09-22": 0
+      },
+      "wordCount": 740377,
+      "avgSentenceLength": 17,
+      "paragraphCount": 45751,
+      "sentenceCount": 44794
+    },
+    {
+      "number": 42,
+      "name": "Public Health",
+      "latest_amended_on": "2025-09-19",
+      "latest_issue_date": "2025-09-19",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-19 to 2025-09-22": 0
+      },
+      "wordCount": 3203284,
+      "avgSentenceLength": 21,
+      "paragraphCount": 142513,
+      "sentenceCount": 153773
+    },
+    {
+      "number": 43,
+      "name": "Public Lands: Interior",
+      "latest_amended_on": "2025-09-22",
+      "latest_issue_date": "2025-09-22",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {},
+      "wordCount": 1253290,
+      "avgSentenceLength": 19,
+      "paragraphCount": 70769,
+      "sentenceCount": 67544
+    },
+    {
+      "number": 44,
+      "name": "Emergency Management and Assistance",
+      "latest_amended_on": "2024-12-31",
+      "latest_issue_date": "2025-01-01",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2024-12-31 to 2025-01-01": 0,
+        "2025-01-01 to 2025-09-22": 0
+      },
+      "wordCount": 337150,
+      "avgSentenceLength": 18,
+      "paragraphCount": 14747,
+      "sentenceCount": 18558
+    },
+    {
+      "number": 45,
+      "name": "Public Welfare",
+      "latest_amended_on": "2025-09-11",
+      "latest_issue_date": "2025-09-11",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-11 to 2025-09-22": 0
+      },
+      "wordCount": 2145843,
+      "avgSentenceLength": 22,
+      "paragraphCount": 93616,
+      "sentenceCount": 100535
+    },
+    {
+      "number": 46,
+      "name": "Shipping",
+      "latest_amended_on": "2025-07-01",
+      "latest_issue_date": "2025-07-01",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-07-01 to 2025-09-22": 0
+      },
+      "wordCount": 1928786,
+      "avgSentenceLength": 17,
+      "paragraphCount": 175964,
+      "sentenceCount": 124971
+    },
+    {
+      "number": 47,
+      "name": "Telecommunication",
+      "latest_amended_on": "2025-09-22",
+      "latest_issue_date": "2025-09-22",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {},
+      "wordCount": 2356543,
+      "avgSentenceLength": 17,
+      "paragraphCount": 232099,
+      "sentenceCount": 156741
+    },
+    {
+      "number": 48,
+      "name": "Federal Acquisition Regulations System",
+      "latest_amended_on": "2025-09-22",
+      "latest_issue_date": "2025-09-22",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {},
+      "wordCount": 2666979,
+      "avgSentenceLength": 16,
+      "paragraphCount": 173976,
+      "sentenceCount": 174129
+    },
+    {
+      "number": 49,
+      "name": "Transportation",
+      "latest_amended_on": "2025-09-05",
+      "latest_issue_date": "2025-09-05",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-05 to 2025-09-22": 0
+      },
+      "wordCount": 4106828,
+      "avgSentenceLength": 17,
+      "paragraphCount": 345570,
+      "sentenceCount": 269768
+    },
+    {
+      "number": 50,
+      "name": "Wildlife and Fisheries",
+      "latest_amended_on": "2025-09-18",
+      "latest_issue_date": "2025-09-18",
+      "up_to_date_as_of": "2025-09-22",
+      "reserved": false,
+      "historicalChanges": {
+        "2025-09-18 to 2025-09-22": 0
+      },
+      "wordCount": 3621714,
+      "avgSentenceLength": 14,
+      "paragraphCount": 278549,
+      "sentenceCount": 293359
+    }
+  ]
+}
